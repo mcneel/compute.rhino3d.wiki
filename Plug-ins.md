@@ -1,4 +1,6 @@
-I started this page to collect information about using Rhino and Grasshopper plug-ins in Compute. Please feel free to add to it!
+This page was started to collect information about using Rhino and Grasshopper plug-ins in Compute. The majority of these plug-ins weren't developed to run in a headless Rhino and some may need a little work to get going.
+
+Please feel free to add to it!
 
 ## Karamba3d
 
